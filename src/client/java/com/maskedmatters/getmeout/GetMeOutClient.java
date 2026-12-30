@@ -7,7 +7,6 @@ import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.gui.screens.TitleScreen;
 import net.minecraft.resources.Identifier;
-import org.lwjgl.glfw.GLFW;
 
 public class GetMeOutClient implements ClientModInitializer {
 
@@ -20,8 +19,8 @@ public class GetMeOutClient implements ClientModInitializer {
 		quitKeybind = KeyMappingHelper.registerKeyMapping(
 				new KeyMapping(
 						"key.getmeout.quit",
-						InputConstants.Type.KEYSYM,
-						GLFW.GLFW_KEY_PERIOD,
+						InputConstants.Type.KEYBOARD,
+						InputConstants.KEY_PERIOD,
 						GETMEOUT_CATEGORY
 				)
 		);
