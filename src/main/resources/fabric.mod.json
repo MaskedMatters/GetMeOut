@@ -12,7 +12,7 @@
 		"sources": "https://github.com/MaskedMatters/GetMeOut"
 	},
 	"license": "CC BY-NC 4.0",
-	"icon": "assets/get-me-out/icon.jpg",
+	"icon": "assets/get-me-out/icon.png",
 	"environment": "client",
 	"entrypoints": {
 		"main": [
@@ -24,7 +24,7 @@
 	},
 	"depends": {
 		"fabricloader": ">=0.17.2",
-		"minecraft": ">=26.1 <=26.2",
+		"minecraft": "26.3",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
